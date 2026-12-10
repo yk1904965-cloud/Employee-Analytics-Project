@@ -1,0 +1,11 @@
+employee_id,name,age,department,salary,joining_date
+1,Rahul Sharma,25,IT,45000.0,2024-01-15
+2,Priya Verma,28,HR,52000.0,2023-06-10
+3,Aman Gupta,30,Finance,60000.0,2022-03-20
+4,Neha Singh,24,Marketing,40000.0,2024-08-01
+5,Rohit Kumar,27,IT,55000.0,2023-11-12
+6,Anjali Mehta,29,Sales,48000.0,2022-09-05
+7,Karan Malhotra,32,Finance,70000.0,2021-05-18
+8,Sneha Jain,26,HR,46000.0,2024-02-14
+9,Vikas Yadav,31,IT,65000.0,2022-12-01
+10,Pooja Sharma,23,Marketing,38000.0,2024-09-10
